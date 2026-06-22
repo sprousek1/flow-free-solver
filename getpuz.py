@@ -87,30 +87,3 @@ def find_puzz(image):
 
 
     return
-
-img = np.array(Image.open("puzzle.png"))
-
-img = np.array(Image.open("puzzle.png"))
-if img.shape[2] == 4:
-    img = img[:, :, :3]
-
-puzz = find_puzz(img)
-print(puzz)
-heads = find_heads(puzz)
-print(grow(puzz, heads))
-# import matplotlib.pyplot as plt
-
-# top, bottom, left, right = find_box(img)
-# grid_size = find_size(img)
-# cell_size = (bottom - top) // grid_size
-
-# print(f"box: top={top}, bottom={bottom}, left={left}, right={right}")
-# print(f"grid_size={grid_size}, cell_size={cell_size}")
-
-# plt.imshow(img)
-# for i in range(grid_size):
-#     for j in range(grid_size):
-#         cy = top + cell_size // 2 + cell_size * i
-#         cx = left + cell_size // 2 + cell_size * j
-#         plt.plot(cx, cy, 'wx', markersize=15, markeredgewidth=2)
-# plt.show()
